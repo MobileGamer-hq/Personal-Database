@@ -1,0 +1,32 @@
+{
+  "1": {
+    "id": "1",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "signup_date": "2025-06-15",
+    "location": "New York, USA",
+    "last_active": "2025-07-28",
+    "posts": 12,
+    "likes": 48
+  },
+  "2": {
+    "id": "2",
+    "name": "Brian Smith",
+    "email": "brian.smith@example.com",
+    "signup_date": "2025-07-01",
+    "location": "Toronto, Canada",
+    "last_active": "2025-07-29",
+    "posts": 7,
+    "likes": 22
+  },
+  "3": {
+    "id": "3",
+    "name": "Carla Davis",
+    "email": "carla.davis@example.com",
+    "signup_date": "2025-05-20",
+    "location": "London, UK",
+    "last_active": "2025-07-26",
+    "posts": 21,
+    "likes": 74
+  }
+}
