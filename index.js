@@ -35,13 +35,3 @@ app.use(collectionRouter);
 app.listen(PORT, () => {
   console.log(`Database Server Running on port ${PORT}`);
 });
-
-
-// const myFS = require("./fileSystem");
-// myFS.createFile("./Database/db.json", {
-//   name: "somto",
-//   date: "1/1/1",
-// });
-
-// console.log(myFS.readDir("./Database"));
-
